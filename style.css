@@ -1,0 +1,170 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #050c1b;
+  color: white;
+}
+
+.header {
+  background: #071329;
+  padding: 22px 15px;
+  text-align: center;
+  border-bottom: 1px solid #203451;
+}
+
+.header h1 {
+  color: #35b8ff;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.header p {
+  color: #b6c9df;
+  margin-top: 7px;
+  font-size: 12px;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 15px;
+  background: #087bd1;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #079fe8;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  background: #0a1930;
+}
+
+.nav button {
+  flex: 1;
+  min-width: 85px;
+}
+
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 15px;
+}
+
+.search-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #304661;
+  border-radius: 7px;
+  background: #101f35;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.search-area input {
+  margin: 0;
+}
+
+.panel, .content-card {
+  background: #0c1b30;
+  border: 1px solid #233c5c;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.panel h2, #contentSection h2 {
+  margin-bottom: 15px;
+  color: #42baff;
+}
+
+#signupForm {
+  display: flex;
+  flex-direction: column;
+}
+
+#signupForm button {
+  padding: 13px;
+}
+
+.hidden {
+  display: none;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.content-card h3 {
+  margin: 12px 0;
+}
+
+.content-card p {
+  color: #c0ccdc;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.tag {
+  color: #39baff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.content-card button {
+  margin: 3px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #071329;
+  color: #aabbd0;
+  font-size: 13px;
+}
+
+#authMessage {
+  margin-top: 12px;
+  color: #53d69a;
+}
+
+@media (max-width: 500px) {
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .search-area {
+    flex-wrap: wrap;
+  }
+
+  .search-area button {
+    width: 100%;
+  }
+}
