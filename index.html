@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071329">
+  <title>INSTANT TIME - The World in Real Time</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>INSTANT TIME</h1>
+    <p>THE WORLD IN REAL TIME</p>
+    <div class="header-actions">
+      <button id="notificationBtn">🔔 Notifications</button>
+      <button id="profileBtn">👤 Profile</button>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <button data-section="news">News</button>
+    <button data-section="videos">Videos</button>
+    <button data-section="shorts">Shorts</button>
+    <button data-section="sports">Sports</button>
+    <button data-section="live">Live TV</button>
+  </nav>
+
+  <main>
+    <section class="search-area">
+      <input id="searchInput" type="search"
+        placeholder="Search news, videos, sports...">
+      <button id="searchBtn">Search</button>
+    </section>
+
+    <section id="authSection" class="panel">
+      <h2>Create your account</h2>
+      <form id="signupForm">
+        <input id="fullName" placeholder="Full name" required>
+        <input id="country" placeholder="Country" required>
+        <input id="age" type="number" placeholder="Age" min="13" required>
+        <input id="email" type="email" placeholder="Email address" required>
+        <input id="password" type="password"
+          placeholder="Password" minlength="8" required>
+        <button type="submit">Create account</button>
+      </form>
+      <p id="authMessage"></p>
+    </section>
+
+    <section id="profileSection" class="panel hidden">
+      <h2>My Profile</h2>
+      <p id="profileInfo">You are not logged in.</p>
+      <button id="logoutBtn">Log out</button>
+    </section>
+
+    <section id="notificationsSection" class="panel hidden">
+      <h2>Notifications</h2>
+      <p id="notificationList">No new notifications.</p>
+    </section>
+
+    <section id="contentSection">
+      <h2 id="sectionTitle">Latest News</h2>
+      <div id="contentList" class="content-grid">
+        <article class="content-card">
+          <span class="tag">WELCOME</span>
+          <h3>Welcome to INSTANT TIME</h3>
+          <p>Your world. Your news. One platform.</p>
+          <button class="likeBtn">♡ Like <span>0</span></button>
+          <button class="shareBtn">Share</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>INSTANT TIME © 2026</p>
+    <p>THE WORLD IN REAL TIME</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
