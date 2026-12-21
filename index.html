@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071329">
+  <title>INSTANT TIME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>INSTANT TIME</h1>
+    <p>THE WORLD IN REAL TIME</p>
+  </div>
+  <button id="notifyBtn">🔔</button>
+</header>
+
+<nav class="navigation">
+  <button data-page="home">Home</button>
+  <button data-page="videos">Videos</button>
+  <button data-page="shorts">Shorts</button>
+  <button data-page="live">Live</button>
+  <button data-page="football">Football</button>
+  <button data-page="community">Community</button>
+  <button data-page="account">Account</button>
+</nav>
+
+<main>
+  <section class="searchbar">
+    <input id="searchInput" placeholder="Search videos, live, posts...">
+    <button id="searchBtn">Search</button>
+  </section>
+
+  <section id="home" class="page">
+    <div class="hero">
+      <h2>THE WORLD IN REAL TIME</h2>
+      <p>News, videos, sports and people in one platform.</p>
+    </div>
+    <h2>Explore INSTANT TIME</h2>
+    <div class="tiles">
+      <button data-page="videos">▶ Videos</button>
+      <button data-page="live">🔴 Live</button>
+      <button data-page="football">⚽ Football</button>
+      <button data-page="community">🌍 Community</button>
+    </div>
+  </section>
+
+  <section id="videos" class="page hidden">
+    <h2>YouTube Videos</h2>
+    <div id="videoResults" class="grid"></div>
+  </section>
+
+  <section id="shorts" class="page hidden">
+    <h2>YouTube Shorts</h2>
+    <div id="shortResults" class="grid"></div>
+  </section>
+
+  <section id="live" class="page hidden">
+    <h2>🔴 YouTube Live</h2>
+    <div id="liveResults" class="grid"></div>
+  </section>
+
+  <section id="football" class="page hidden">
+    <h2>⚽ Live Football Scores</h2>
+    <button id="loadFootball">Refresh Scores</button>
+    <div id="footballResults" class="grid"></div>
+  </section>
+
+  <section id="community" class="page hidden">
+    <h2>🌍 Community Posts</h2>
+    <div class="panel">
+      <h3>Create a post</h3>
+      <textarea id="postText" placeholder="What is happening in your world?"></textarea>
+      <label>Upload photo or video</label>
+      <input id="postMedia" type="file" accept="image/*,video/mp4,video/webm">
+      <button id="publishBtn">Publish Post</button>
+      <p id="postMessage"></p>
+    </div>
+    <div id="postResults"></div>
+  </section>
+
+  <section id="account" class="page hidden">
+    <div id="registerPanel" class="panel">
+      <h2>Create Account</h2>
+      <form id="registerForm">
+        <input id="regName" placeholder="Full name" required>
+        <input id="regCountry" placeholder="Country" required>
+        <input id="regEmail" type="email" placeholder="Email" required>
+        <input id="regPassword" type="password"
+          placeholder="Password (10 characters minimum)" required minlength="10">
+        <button type="submit">Create Account</button>
+      </form>
+      <p id="registerMessage"></p>
+      <hr>
+      <h3>Already registered?</h3>
+      <form id="loginForm">
+        <input id="loginEmail" type="email" placeholder="Email" required>
+        <input id="loginPassword" type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p id="loginMessage"></p>
+    </div>
+
+    <div id="profilePanel" class="panel hidden">
+      <h2>My Profile</h2>
+      <div id="profileInfo"></div>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </section>
+
+  <section id="notifications" class="page hidden">
+    <h2>Notifications</h2>
+    <p>Notifications will appear here.</p>
+  </section>
+</main>
+
+<footer>
+  <h3>INSTANT TIME</h3>
+  <p>THE WORLD IN REAL TIME</p>
+  <p>© 2026 INSTANT TIME</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
